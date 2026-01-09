@@ -1,0 +1,20 @@
+Disease,Precaution_1,Precaution_2,Precaution_3,Precaution_4
+allergic_rhinitis,Limit exposure to pollen and dust,Use nasal saline rinses,Take antihistamines if advised,Consider allergy evaluation if frequent
+anxiety_disorder,Practice slow breathing exercises,Limit caffeine and stimulants,Use coping techniques or therapy,Consult mental health professional for persistent symptoms
+asthma_exacerbation,Use rescue inhaler as prescribed,"Avoid smoke, dust and known triggers",Monitor breathing and peak flow if available,Seek urgent care if inhaler relief is inadequate
+covid,Isolate and wear mask,Monitor oxygen saturation if possible,Hydrate and rest adequately,Seek urgent care if breathless or chest pain
+depression,Maintain regular sleep and activity schedule,Stay connected with supportive people,Avoid alcohol or substance use,Seek professional help if thoughts of self-harm occur
+diabetes,Monitor blood sugar regularly,Follow diet and medication plan,Stay physically active,Have regular eye and foot checks
+eczema,Moisturize skin frequently,Avoid harsh soaps and hot showers,Use topical creams as prescribed,Avoid scratching to reduce infection risk
+flu,Rest and maintain hydration,Use fever reducers as advised,Stay home to avoid spreading infection,Visit doctor if breathing worsens
+gerd,"Avoid heavy, spicy and late-night meals",Elevate head of bed while sleeping,"Limit caffeine, alcohol and smoking",Take antacids or PPIs if prescribed
+heart_attack,Call emergency services immediately,Chew aspirin if not allergic and advised,Avoid physical exertion,Follow cardiologist’s instructions closely
+heart_failure,Track daily weight and swelling,Limit salt and fluid intake as advised,Take heart medicines consistently,Seek urgent care for sudden breathlessness
+hypertension,Take blood pressure medicines regularly,Reduce salt intake,Exercise as tolerated,Monitor blood pressure at home if possible
+irritable_bowel_syndrome,Follow a consistent meal schedule,Identify and limit trigger foods,Increase fiber gradually if advised,Use stress-reduction techniques
+kidney_stone,Drink plenty of fluids,Take pain medicines as prescribed,Strain urine to capture passed stones,Seek urgent care for severe pain or fever
+migraine,"Rest in a dark, quiet room",Use prescribed headache medication,Stay hydrated and eat regularly,Track triggers like stress or certain foods
+peptic_ulcer,Avoid NSAIDs and alcohol,Take prescribed acid-reducing medicines,"Eat smaller, more frequent meals",Seek care if vomiting blood or black stool
+pneumonia,Seek medical evaluation for antibiotics,Complete full course of prescribed medicines,Practice deep breathing and coughing exercises,Follow up if fever or breathlessness persists
+tension_headache,Practice relaxation and stretching,Ensure adequate sleep and posture,Use simple pain relief if needed,Reduce screen time and eye strain
+urinary_tract_infection,Increase water intake,Complete prescribed antibiotics,Maintain good hygiene,Seek care if fever or flank pain develops

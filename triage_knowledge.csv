@@ -1,0 +1,20 @@
+Disease,Urgency,Specialist,Advice
+allergic_rhinitis,Self-healing,Allergist / ENT,Allergen avoidance and antihistamines
+anxiety_disorder,See doctor,Psychiatrist / Psychologist,"Therapy and, if needed, medication"
+asthma_exacerbation,Urgent,Pulmonologist,Use inhaler and seek urgent care if not relieved
+covid,Urgent,Pulmonologist,"Isolate, monitor breathing and seek care if worse"
+depression,See doctor,Psychiatrist / Psychologist,Professional mental health support
+diabetes,See doctor,Endocrinologist,Long‑term monitoring and medication adjustment
+eczema,Self-healing,Dermatologist,Skin care and topical treatment
+flu,See doctor,Primary care / GP,"Rest, fluids and monitor symptoms"
+gerd,See doctor,Gastroenterologist,Lifestyle changes and acid suppression therapy
+heart_attack,Urgent,Cardiologist,Emergency hospital care immediately
+heart_failure,Urgent,Cardiologist,Optimization of heart medicines and fluid control
+hypertension,See doctor,Primary care / GP,Regular BP checks and medication
+irritable_bowel_syndrome,See doctor,Gastroenterologist,"Diet, fiber and stress management"
+kidney_stone,Urgent,Urologist,Pain control and imaging to guide management
+migraine,See doctor,Neurologist,Use migraine medicines and avoid triggers
+peptic_ulcer,See doctor,Gastroenterologist,Medical therapy and evaluation for bleeding risk
+pneumonia,Urgent,Pulmonologist,Needs prompt clinical evaluation and possible antibiotics
+tension_headache,Self-healing,Primary care / GP,Stress management and posture correction
+urinary_tract_infection,See doctor,Primary care / GP,Antibiotics and hydration

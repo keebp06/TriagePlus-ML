@@ -1,0 +1,20 @@
+Disease,Description
+allergic_rhinitis,"Allergic reaction in nose causing sneezing, runny nose and itching."
+anxiety_disorder,"Excessive worry with palpitations, shortness of breath and restlessness."
+asthma_exacerbation,"Worsening of asthma with wheeze, tight chest and shortness of breath."
+covid,"Respiratory viral infection with fever, cough, fatigue and possible loss of smell or taste."
+depression,"Persistent low mood with loss of interest, energy and appetite."
+diabetes,"Metabolic disorder with high blood sugar, thirst and frequent urination."
+eczema,"Chronic inflammatory skin condition with dry, itchy rash."
+flu,"Acute viral respiratory infection causing fever, cough, body aches and fatigue."
+gerd,Chronic acid reflux causing heartburn and chest discomfort.
+heart_attack,Sudden blockage of heart artery causing crushing chest pain and shortness of breath.
+heart_failure,"Weak heart pump leading to fatigue, breathlessness and leg swelling."
+hypertension,Persistently elevated blood pressure that may cause headache or dizziness.
+irritable_bowel_syndrome,Functional bowel disorder with crampy abdominal pain and altered stool pattern.
+kidney_stone,Hard deposits in kidneys causing severe flank pain and sometimes blood in urine.
+migraine,Recurrent severe headache often with nausea and sensitivity to light.
+peptic_ulcer,Sore in the stomach or duodenal lining leading to burning abdominal pain.
+pneumonia,"Infection of the lungs leading to cough, phlegm, chest pain and breathing difficulty."
+tension_headache,Band-like head pain related to muscle tension or stress.
+urinary_tract_infection,Infection of urinary tract causing burning urination and frequency.
